@@ -1,5 +1,10 @@
 Hello Git
 This is my Dev Exeriment
+
 added from feature branch 
 hello from conflict branch
 hello from main branch
+
+Added from feature branch
+Hello from Conflict branch
+
